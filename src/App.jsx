@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 可以在这里添加自定义的全局样式 */
+body {
+  @apply bg-slate-950;
+}
